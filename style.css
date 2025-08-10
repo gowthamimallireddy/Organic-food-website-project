@@ -1324,7 +1324,6 @@ h2{
     display: flex;
     flex-direction: column;
     width:90%;
-    margin-left: 50px;
 
     }
     .about-para{
@@ -1354,12 +1353,14 @@ h2{
     .heading-lines{
 
     margin-top: 10px;
+    margin-left: 100px;
+   
 }
     .green{
-        margin-left: 220px;
+        margin-left: 100px;
     }
     .red{
-        margin-left: 210px;
+        margin-left: 90px;
     }
     .para5{
         font-size: 2.2rem;
@@ -1477,19 +1478,22 @@ h2{
     
 }
 .review1{
-    margin-left: 100px;
+    margin-left: 80px;
 }
 .review2{
-    margin-left: 100px;
+    margin-left: 80px;
 }
 .review3{
-    margin-left: 100px;
+    margin-left: 80px;
 }
 .sub-vlog{
     display: flex;
     flex-direction: column;
     margin-left: 20px;
-    width: 430px;
+    width: 400px;
+}
+.vlog1{
+    margin-left: 50px;
 }
 
 .footer{
@@ -1505,16 +1509,16 @@ h2{
 }
 .sub-footer2{
     margin-top: 10px;
-    margin-left: 80px;
+    margin-left: 60px;
 }
 .sub-footer3{
      margin-top: 10px;
-    margin-left: 80px;
+    margin-left: 60px;
 
 }
 .sub-footer4{
      margin-top: 10px;
-    margin-left: 80px;
+    margin-left: 60px;
 }
 .footer2{
     background-color: black;

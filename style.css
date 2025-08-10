@@ -15,7 +15,6 @@ body{
 .nav{
     background-image: url('./carousel-2\ \(1\).jpg');
     background-size: cover;
-    background-repeat: no-repeat;
     height: 700px;
     width: 100%;
 }
@@ -1257,8 +1256,8 @@ h2{
         display: none;
     }
     #menu-toggle:checked ~ .menu-bar2{
-        display: inline-flex;
-        margin-right: 0px;
+        display: flex;
+
     }
     #menu-toggle{
         margin-left: auto;
@@ -1320,21 +1319,22 @@ h2{
         font-size: medium;
     }
     .about{
-    margin-top: 50px;
+    margin-top: 30px;
     display: flex;
     flex-direction: column;
+    margin-left: 50px;
     width:90%;
 
     }
     .about-para{
         margin-top: 10px;
         height: 300px;
-        margin-left: 50px;
+        margin-left: 30px;
     }
 
     .image1{
         height: 350px;
-        margin-left: 50px;
+        margin-left: 30px;
         width: 350px;
     }
     .para2{
